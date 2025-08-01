@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ekolojik Aşko 🌱</title>
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #d4f1c5, #7bb661);
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      color: #2f4f2f;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 30px;
+      text-align: center;
+    }
+    .kutu {
+      background: #e6f2d7cc;
+      border-radius: 25px;
+      padding: 30px 40px;
+      box-shadow: 0 0 15px #a2c47dcc;
+      max-width: 500px;
+    }
+    h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      color: #3b6e30;
+    }
+    p {
+      font-size: 22px;
+      margin: 15px 0;
+      line-height: 1.4;
+    }
+    ul {
+      text-align: left;
+      margin: 20px 0 0 30px;
+      font-size: 20px;
+      color: #335522;
+    }
+    ul li {
+      margin-bottom: 12px;
+    }
+    /* Hareketli yaprak */
+    .yaprak {
+      position: fixed;
+      width: 40px;
+      height: 40px;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Leaf_icon.svg/120px-Leaf_icon.svg.png') no-repeat center/contain;
+      animation: yaprakHareket 8s linear infinite;
+      opacity: 0.7;
+      top: -50px;
+      left: 20%;
+      pointer-events: none;
+    }
+    .yaprak:nth-child(2) {
+      left: 60%;
+      animation-duration: 10s;
+      animation-delay: 3s;
+      width: 30px;
+      height: 30px;
+      opacity: 0.5;
+    }
+    .yaprak:nth-child(3) {
+      left: 80%;
+      animation-duration: 9s;
+      animation-delay: 5s;
+      width: 50px;
+      height: 50px;
+      opacity: 0.6;
+    }
+    @keyframes yaprakHareket {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.7;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="yaprak"></div>
+  <div class="yaprak"></div>
+  <div class="yaprak"></div>
+
+  <div class="kutu">
+    <h1>Ekolojik Aşko 🌱</h1>
+    <p>Doğaya saygı, geleceğe yatırım demek.</p>
+    <p>Her küçük adım, büyük farklar yaratır. Sen de bu yolun parlayan yıldızı olabilirsin!</p>
+
+    <ul>
+      <li>♻️ Atıklarını azalt, geri dönüşüme önem ver.</li>
+      <li>🚶‍♀️ Kısa mesafelere yürüyerek git, araç kullanımı azalt.</li>
+      <li>💧 Su tasarrufu yap, gereksiz su tüketiminden kaçın.</li>
+      <li>🌱 Enerji tasarrufu sağla, ışıkları kapat ve cihazları prizden çek.</li>
+      <li>🍃 Doğal ve yerel ürünleri tercih et, çevreyi koru.</li>
+      <li>🚿 Kısa duş al, suyu israf etme.</li>
+      <li>🛍 Bez çanta taşı, plastikten uzak dur.</li>
+      <li>🔌 Kullanmadığın elektronik aletleri fişten çek.</li>
+      <li>🌞 Güneş ışığını kullan, enerji tasarrufu yap.</li>
+      <li>🌿 Bitki yetiştir, doğayı evine getir.</li>
+
+    </ul>
+    <p>Unutma, gezegenimiz bizim evimizdir 💚</p>
+  </div>
+</body>
+</html>
